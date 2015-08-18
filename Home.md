@@ -15,7 +15,7 @@
 
 ## Sobre Top Asteroids
 
-Jogo de batalha de navas baseado no classico jogo Asteroids para batalha de IAs.
+Jogo de batalha de naves baseado no classico jogo Asteroids para batalha de IAs.
 
 O repositório com o jogo e pacote inicial encontra-se neste aqui: https://github.com/pzucco/top-asteroids-challenge .
 
