@@ -1,5 +1,6 @@
 
-Top Asteroids AI Challenge 
+# Top Asteroids AI Challenge 
+
 
 
 Conteudo:
@@ -16,7 +17,7 @@ Submissão
 Premiação
 
 
-Sobre Top Asteroids
+## Sobre Top Asteroids
 
 Jogo de batalha de navas baseado no classico jogo Asteroids para batalha de IAs. Para participar é necessario baixar o pacote do jogo pelos links a seguir:
 
@@ -24,7 +25,7 @@ Download Top Asteroids Mac
 Download Top Asteroids Win
 Download Top Asteroids Linux (comming soon)
 
-Regras Campeonato
+## Regras Campeonato
 
 Ocorrerá um campeonato com premiação de um iPad.
 Serão rodadas de 8 participantes cada, na qual o vencedor passa pra próxima fase.
@@ -32,7 +33,7 @@ O vencedor é o bot que tiver o maior número de KILLs no final de 3 rodadas.
 Caso haja empate, rodamos o round novamente até que um vencedor apareça.
 A final terá 8 participantes e apenas aquele que tiver o maior número de KILLs no final de 3 rodadas, ganha.
 
-Regras Gameplay
+## Regras Gameplay
 
 Vence a IA que obtiver mais Kills acumulados durante uma serie de partidas.
 
@@ -41,6 +42,7 @@ Vence a IA que obtiver mais Kills acumulados durante uma serie de partidas.
 * O participante tem a opção de escolher uma das 3 linguagens fornecidas
 * O participante pode incluir novos fontes se julgar necessário
 * Para participar, o participante deverá enviar todos fontes necessários para compilar seu, bot junto com instruções de como fazer, até a data limite.
+
 O participante será desqualificado se o bot:
 * Demorar mais de 30 ticks para responder
 * Causar leaks ou exceder a memória (50mb max.)
@@ -57,12 +59,10 @@ Manual Gameplay
 O controle da nave é feito por meio dos thrusters. O Main Thruster é mais potente que faz o movemento pra frente e para traz. Os Side Thrusters servem para rotação quando em sentidos alternados e para movimento lateral quando no mesmo sentido. 
 
 O canhão da nave somente atira para frente. Possui 3 niveis de charge, onde quanto mais potente mais rapido. 
-
     
-Constantes Globais
+## Constantes Globais
 
 Pode se considerar o movimento da nave como inercial, sem atrito e com colisões elasticas. Nesta tabela estão listados as constantes de gameplay:
-
 
 Attribute | Value |
 Update Interval | 0.05 s |
@@ -79,7 +79,7 @@ Meteor Speed After Split | 8 m/s |
 Meteor Masses | 9 kg, 3 kg, 1 kg |
 Meteor Radius | 4 m, 2 m, 1 m |
 
-Manual Técnico
+## Manual Técnico
 
 Dentro do pacote estamos disponibilizando a interface para implementação dos bots em 3 linguagens diferentes (Python, Java e C++). O participante poderá escolher a linguagem que preferir. Todo esse material estará localizado na pasta Bots.
 
@@ -99,7 +99,7 @@ GameState.lasers | mapa / dict <uid: Laser> |Dicionário contendo todos lasers a
 [Método] GameState.log(String msg) | | Envia uma mensagem de debug / log para ser mostrada dentro do jogo. 
 
 
-GameObject
+**GameObject**
 Contem atributos comuns a todos objetos físicos do jogo.
 
 Atributos | Tipo | Descrição
@@ -111,9 +111,10 @@ GameObject.velx | float | Velocidade do objeto (por segundo)
 GameObject.vely | float | Velocidade do objeto (por segundo)
 GameObject.radius | float | Raio do objeto
 
-Ship : GameObject
+**Ship : GameObject**
 atributos herdados de GameObject 
 +
+
 Atributos | Tipo | Descrição
 ----------|------|----------
 Ship.ang | float | Direção que nave está apontando
@@ -124,9 +125,10 @@ Ship.score | int | Número de abates
 Rock : GameObject
 somente atributos herdados de GameObject
 
-Laser : GameObject
+**Laser : GameObject**
 atributos herdados de GameObject 
 +
+
 Atributos | Tipo | Descrição
 ----------|------|----------
 Laser.lifetime | float | Tempo restante para tiro desaparecer (em segundos)
@@ -134,11 +136,65 @@ Laser.owner | int | Uid da nave que atirou o laser
 
 Action
 Especifica as ações que devem ser executadas pelo bot no próximo tick.
+
 Atributos | Tipo | Range | Descrição
 ----------|------|-------|----------
 Action.thrust | float | [-1, 1] | Motor principal. Impulsiona pra frente e pra trás.
 Action.sideThrustFront | float | [-1, 1] | Motor principal. Impulsiona a parte frontal para esquerda ou direita.
 Action.sideThrustBack | float | [-1, 1] | Motor principal. Impulsiona a parte traseira para esquerda ou direita.
 Action.shoot | int | [0, 3] | Dá comando referente a arma laser: 0 = carregar, N = atirar laser com força N
+
+## Instruções Python
+
+Utilize o fonte localizado em "Bots/python/stupid_bot.py" como exemplo para implementar seu bot.
+
+É permitida a alteração do fonte "bot_interface.py" se julgar necessário.
+
+De maneira geral a classe BotBase deve ser extendida e o método Process(GameState) implementado. Informações referentes a nave do bot encontram-se no próprio objeto. O método deve retornar uma Action.
+
+Para instalar o bot, execute o jogo e através do menu "Install New Bot" configure o comando "python" com argumento "./caminho/do/script.py"
+
+**ATENÇÃO:**
+A interface utiliza o std:in, std:out e std:err para realizar a comunicação, e portanto, chamadas puts, input, ou qualquer outra que use os pipes stdin, stdout ou stderr não são suportadas. Utilize GameState.log(mensagem) para mostrar mensagens de log dentro da partida.
+
+## Instruções Java
+
+Utilize o projeto (da IDE Eclipse) localizado em "Bots/java/JavaBot" como exemplo para implementar seu bot.
+
+É permitida a alteração do pacote "bot_interface" se julgar necessário.
+
+De maneira geral a classe BotBase deve ser extendida e o método Process(GameState) implementado. Informações referentes a nave do bot encontram-se no próprio objeto. O método deve retornar uma Action.
+
+Para compilar, gere um "Jar Executável" com sua classe bot.
+
+Para instalar o bot, execute o jogo e através do menu "Install New Bot" configure o parametro comando "java", e argumento "-jar ./caminho/do/jar.jar"
+
+**ATENÇÃO:**
+A interface utiliza o std:in, std:out e std:err para realizar a comunicação, e portanto, chamadas puts, input, ou qualquer outra que use pipes stdin, stdout ou stderr não são suportadas. Utilize GameState.log(mensagem) para mostrar mensagens de log dentro da partida.
+
+## Instruções C++
+
+Utilize o projeto (da IDE Mono Developer) localizado em "Bots/cpp/StupidBot/StupidBot.sln" como exemplo para implementar seu bot. Outros compilers como (Visual Studio e Xcode) podem ser utilizados.
+
+É permitida a alteração dos fontes "bot_interface.x" e "BotBase.x" se julgar necessário.
+
+De maneira geral a classe BotBase deve ser extendida e o método Process() implementado. Informações referentes a nave do bot encontram-se no atributo *myShip. Para configurar a ação utilizando-se dos atributos thurst, sideThrustFront, sideThrustBack, shoot.
+
+Altere o main.cpp para carregar sua classe e utilize "Build All" para compilar.
+
+Para instalar o bot, execute o jogo e através do menu "Install New Bot" configure o parametro comando "./caminho/ate/executavel"
+
+**ATENÇÃO:**
+A interface utiliza o std:in, std:out e std:err para realizar a comunicação, e portanto, chamadas puts, input, ou qualquer outra que use pipes stdin, stdout ou stderr não são suportadas. Utilize GameState->Log(mensagem) para mostrar mensagens de log dentro da partida.
+
+
+## Submissão
+
+Envie um email com arquivo contendo o código-fonte do seu bot, junto com instruções de compilação para desafio@tfgco.com até o dia 7/9!
+
+## Premiação
+
+O vencedor da final da competição vai ganhar 1 iPad!
+
 
 
