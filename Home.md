@@ -17,9 +17,11 @@
 
 ## Sobre Top Asteroids
 
-Jogo de batalha de naves baseado no classico jogo Asteroids para batalha de IAs.
+Top Asteroids é uma competição de Bots (ou IAs) promovida pela Top Free Games, na qual os participantes enviarão seus algoritmos para competir entre si.
 
-O repositório com o pacote inicial encontra-se neste aqui: https://github.com/pzucco/top-asteroids-challenge .
+O jogo utilizado no campeonato será uma adaptação com batalha do clássico Asteroids, desenhado para fornecer gameplay competitivo e interessante para os bots.
+
+O repositório com o pacote inicial do participante encontra-se neste aqui: https://github.com/pzucco/top-asteroids-challenge .
 
 O pacote inicial contem os executáveis do jogo para Windows, OSX e Linux, e a pasta "Bots" onde se encontra a interface para programação dos bots. 
 
