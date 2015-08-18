@@ -150,7 +150,8 @@ De maneira geral a classe BotBase deve ser extendida e o método Process(GameSta
 Para instalar o bot, execute o jogo e através do menu "Install New Bot" configure o comando "python" com argumento "./caminho/do/script.py"
 
 **ATENÇÃO:**
-A interface utiliza o std:in, std:out e std:err para realizar a comunicação, e portanto, chamadas puts, input, ou qualquer outra que use os pipes stdin, stdout ou stderr não são suportadas. Utilize GameState.log(mensagem) para mostrar mensagens de log dentro da partida.
+_A interface utiliza os pipes std:in, std:out e std:err para realizar a comunicação. Portanto, qualquer  chamada que os utilize pode ocasionar causar erros (puts, System.out, cout, etc...)._
+Utilize GameState.log(mensagem) para mostrar mensagens de log dentro da partida.
 
 ## Instruções Java
 
@@ -165,7 +166,8 @@ Para compilar, gere um "Jar Executável" com sua classe bot.
 Para instalar o bot, execute o jogo e através do menu "Install New Bot" configure o parametro comando "java", e argumento "-jar ./caminho/do/jar.jar"
 
 **ATENÇÃO:**
-A interface utiliza o std:in, std:out e std:err para realizar a comunicação, e portanto, chamadas puts, input, ou qualquer outra que use pipes stdin, stdout ou stderr não são suportadas. Utilize GameState.log(mensagem) para mostrar mensagens de log dentro da partida.
+_A interface utiliza os pipes std:in, std:out e std:err para realizar a comunicação. Portanto, qualquer  chamada que os utilize pode ocasionar causar erros (puts, System.out, cout, etc...)._
+Utilize GameState.log(mensagem) para mostrar mensagens de log dentro da partida.
 
 ## Instruções C++
 
@@ -180,7 +182,8 @@ Altere o main.cpp para carregar sua classe e utilize "Build All" para compilar.
 Para instalar o bot, execute o jogo e através do menu "Install New Bot" configure o parametro comando "./caminho/ate/executavel"
 
 **ATENÇÃO:**
-A interface utiliza o std:in, std:out e std:err para realizar a comunicação, e portanto, chamadas puts, input, ou qualquer outra que use pipes stdin, stdout ou stderr não são suportadas. Utilize GameState->Log(mensagem) para mostrar mensagens de log dentro da partida.
+_A interface utiliza os pipes std:in, std:out e std:err para realizar a comunicação. Portanto, qualquer  chamada que os utilize pode ocasionar causar erros (puts, System.out, cout, etc...)._
+Utilize GameState.log(mensagem) para mostrar mensagens de log dentro da partida.
 
 
 ## Submissão
@@ -190,4 +193,3 @@ Envie um email com arquivo contendo o código-fonte do seu bot, junto com instru
 ## Premiação
 
 O vencedor da final da competição vai ganhar 1 iPad!
-
