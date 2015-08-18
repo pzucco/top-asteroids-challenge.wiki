@@ -19,7 +19,9 @@
 
 Jogo de batalha de naves baseado no classico jogo Asteroids para batalha de IAs.
 
-O repositório com o jogo e pacote inicial encontra-se neste aqui: https://github.com/pzucco/top-asteroids-challenge .
+O repositório com o pacote inicial encontra-se neste aqui: https://github.com/pzucco/top-asteroids-challenge .
+
+O pacote inicial contem os executáveis do jogo para Windows, OSX e Linux, e a pasta "Bots" onde se encontra a interface para programação dos bots. 
 
 ## Regras Gameplay
 
