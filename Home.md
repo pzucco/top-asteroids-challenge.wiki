@@ -19,11 +19,9 @@ Premiação
 
 ## Sobre Top Asteroids
 
-Jogo de batalha de navas baseado no classico jogo Asteroids para batalha de IAs. Para participar é necessario baixar o pacote do jogo pelos links a seguir:
+Jogo de batalha de navas baseado no classico jogo Asteroids para batalha de IAs.
 
-Download Top Asteroids Mac
-Download Top Asteroids Win
-Download Top Asteroids Linux (comming soon)
+O repositório com o jogo e pacote inicial encontra-se neste aqui: https://github.com/pzucco/top-asteroids-challenge .
 
 ## Regras Campeonato
 
@@ -134,7 +132,7 @@ Atributos | Tipo | Descrição
 Laser.lifetime | float | Tempo restante para tiro desaparecer (em segundos)
 Laser.owner | int | Uid da nave que atirou o laser
 
-Action
+**Action**
 Especifica as ações que devem ser executadas pelo bot no próximo tick.
 
 Atributos | Tipo | Range | Descrição
@@ -195,6 +193,5 @@ Envie um email com arquivo contendo o código-fonte do seu bot, junto com instru
 ## Premiação
 
 O vencedor da final da competição vai ganhar 1 iPad!
-
 
 
