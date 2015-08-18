@@ -1,9 +1,15 @@
 
 # Top Asteroids AI Challenge 
 
+# Table of Contents
+1. [Sobre Top Asteroids](##Sobre Top Asteroids)
+2. [Regras Campeonato](##Regras Campeonato)
+3. [Regras Gameplay](##Regras Gameplay)
+3. [Regras Gameplay](##Regras Gameplay)
+3. [Regras Gameplay](##Regras Gameplay)
+3. [Regras Gameplay](##Regras Gameplay)
 
-
-Conteudo:
+| Conteudo |
 Sobre Top Asteroids
 Regras Campeonato
 Regras Gameplay
@@ -63,6 +69,7 @@ O canhão da nave somente atira para frente. Possui 3 niveis de charge, onde qua
 Pode se considerar o movimento da nave como inercial, sem atrito e com colisões elasticas. Nesta tabela estão listados as constantes de gameplay:
 
 Attribute | Value |
+----------|-------|
 Update Interval | 0.05 s |
 Ship Mass | 1 kg |
 Main Thruster Force | 30kg*m/s2 |
@@ -193,5 +200,4 @@ Envie um email com arquivo contendo o código-fonte do seu bot, junto com instru
 ## Premiação
 
 O vencedor da final da competição vai ganhar 1 iPad!
-
 
