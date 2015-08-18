@@ -3,7 +3,9 @@
 
 # Table of Contents
 1. [Sobre Top Asteroids](## Sobre Top Asteroids)
+2. [Regras Gameplay](## Regras Gameplay)
 2. [Regras Campeonato](## Regras Campeonato)
+2. [Regras Técnicas](## Regras Técnicas)
 3. [Manual Gameplay](## Manual Gameplay)
 4. [Manual Técnico](## Manual Técnico)
 5. [Instruções Python](## Instruções Python)
@@ -32,7 +34,7 @@ Os participantes serão divididos em grupos de até 8 competidores, com os quais
 A cada fase os vencedores da fase anterior competirão entre si, seguindo um sistema de eliminatórias, até que se encontre o vencedor.
 
 
-**Regras Técnicas**
+## Regras Técnicas
 
 * O participante tem a opção de escolher uma das 3 linguagens fornecidas
 * O participante pode incluir novos fontes se julgar necessário
