@@ -56,6 +56,8 @@ O participante será desqualificado se o bot:
 O controle da nave é feito por meio dos thrusters. O Main Thruster é mais potente que faz o movemento pra frente e para traz. Os Side Thrusters servem para rotação quando em sentidos alternados e para movimento lateral quando no mesmo sentido. 
 
 O canhão da nave somente atira para frente. Possui 3 niveis de charge, onde quanto mais potente mais rapido. 
+
+![](http://i58.tinypic.com/2ch897d.jpg)
     
 ## Constantes Globais
 
