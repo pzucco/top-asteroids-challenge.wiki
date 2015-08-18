@@ -36,7 +36,7 @@ Regras Gameplay
 
 Vence a IA que obtiver mais Kills acumulados durante uma serie de partidas.
 
-Regras Técnicas
+**Regras Técnicas**
 
 * O participante tem a opção de escolher uma das 3 linguagens fornecidas
 * O participante pode incluir novos fontes se julgar necessário
@@ -65,9 +65,6 @@ Pode se considerar o movimento da nave como inercial, sem atrito e com colisões
 
 
 Attribute | Value |
-:-- | :--: | --:
-
-Attribute |
 Update Interval | 0.05 s |
 Ship Mass | 1 kg |
 Main Thruster Force | 30kg*m/s2 |
@@ -81,5 +78,67 @@ Laser Lifetime | 3 s |
 Meteor Speed After Split | 8 m/s |
 Meteor Masses | 9 kg, 3 kg, 1 kg |
 Meteor Radius | 4 m, 2 m, 1 m |
+
+Manual Técnico
+
+Dentro do pacote estamos disponibilizando a interface para implementação dos bots em 3 linguagens diferentes (Python, Java e C++). O participante poderá escolher a linguagem que preferir. Todo esse material estará localizado na pasta Bots.
+
+As entidades listadas a seguir possuem representações similares nas 3 linguagens:
+
+
+
+
+Atributos | Tipo | Descrição
+----------|------|----------
+GameState.timestep | float | Intervalo fixo entre ciclos / ticks do jogo (em segundos)
+GameState.tick | int | Ciclo atual do jogo. Pode pular mais de um valor se bot demorar muito para responder.
+GameState.arenaRadius | float | Raio da arena
+GameState.ships | mapa / dict <uid: Ship> | Dicionário contendo todas naves ativas e presentes no jogo
+GameState.rocks | mapa / dict <uid: Rock> | Dicionário contendo todas pedras ativas e presentes no jogo
+GameState.lasers | mapa / dict <uid: Laser> |Dicionário contendo todos lasers ativos e presentes no jogo
+[Método] GameState.log(String msg) | | Envia uma mensagem de debug / log para ser mostrada dentro do jogo. 
+
+
+GameObject
+Contem atributos comuns a todos objetos físicos do jogo.
+
+Atributos | Tipo | Descrição
+----------|------|----------
+GameObject.uid | int | Identificador único do objeto
+GameObject.posx | float | Posição do objeto
+GameObject.posy | float | Posição do objeto
+GameObject.velx | float | Velocidade do objeto (por segundo)
+GameObject.vely | float | Velocidade do objeto (por segundo)
+GameObject.radius | float | Raio do objeto
+
+Ship : GameObject
+atributos herdados de GameObject 
++
+Atributos | Tipo | Descrição
+----------|------|----------
+Ship.ang | float | Direção que nave está apontando
+Ship.velang | float | Velocidade angular da nave (por segundo)
+Ship.charge | float | Força carregada da arma laser
+Ship.score | int | Número de abates
+
+Rock : GameObject
+somente atributos herdados de GameObject
+
+Laser : GameObject
+atributos herdados de GameObject 
++
+Atributos | Tipo | Descrição
+----------|------|----------
+Laser.lifetime | float | Tempo restante para tiro desaparecer (em segundos)
+Laser.owner | int | Uid da nave que atirou o laser
+
+Action
+Especifica as ações que devem ser executadas pelo bot no próximo tick.
+Atributos | Tipo | Range | Descrição
+----------|------|-------|----------
+Action.thrust | float | [-1, 1] | Motor principal. Impulsiona pra frente e pra trás.
+Action.sideThrustFront | float | [-1, 1] | Motor principal. Impulsiona a parte frontal para esquerda ou direita.
+Action.sideThrustBack | float | [-1, 1] | Motor principal. Impulsiona a parte traseira para esquerda ou direita.
+Action.shoot | int | [0, 3] | Dá comando referente a arma laser: 0 = carregar, N = atirar laser com força N
 
 
