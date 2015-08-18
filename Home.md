@@ -2,15 +2,15 @@
 # Top Asteroids AI Challenge 
 
 # Table of Contents
-1. [Sobre Top Asteroids](##Sobre Top Asteroids)
-2. [Regras Campeonato](##Regras Campeonato)
-3. [Manual Gameplay](##Manual Gameplay)
-4. [Manual Técnico](##Manual Técnico)
-5. [Instruções Python](##Instruções Java)
-6. [Instruções Java](##Instruções Java)
-7. [Instruções C++](##Instruções C++)
-8. [Submissão](##Submissão)
-9. [Premiação](##Premiação)
+1. [Sobre Top Asteroids](## Sobre Top Asteroids)
+2. [Regras Campeonato](## Regras Campeonato)
+3. [Manual Gameplay](## Manual Gameplay)
+4. [Manual Técnico](## Manual Técnico)
+5. [Instruções Python](## Instruções Python)
+6. [Instruções Java](## Instruções Java)
+7. [Instruções C++](## Instruções C++)
+8. [Submissão](## Submissão)
+9. [Premiação](## Premiação)
 
 
 ## Sobre Top Asteroids
