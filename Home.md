@@ -19,17 +19,18 @@ Jogo de batalha de naves baseado no classico jogo Asteroids para batalha de IAs.
 
 O repositório com o jogo e pacote inicial encontra-se neste aqui: https://github.com/pzucco/top-asteroids-challenge .
 
-## Regras Campeonato
-
-Ocorrerá um campeonato com premiação de um iPad.
-Serão rodadas de 8 participantes cada, na qual o vencedor passa pra próxima fase.
-O vencedor é o bot que tiver o maior número de KILLs no final de 3 rodadas.
-Caso haja empate, rodamos o round novamente até que um vencedor apareça.
-A final terá 8 participantes e apenas aquele que tiver o maior número de KILLs no final de 3 rodadas, ganha.
-
 ## Regras Gameplay
 
-Vence a IA que obtiver mais Kills acumulados durante uma serie de partidas.
+Vence a IA que obtiver mais Kills acumulados durante uma série de partidas.
+
+## Regras Campeonato
+
+Ocorrerá um campeonato com premiação de um iPad. O participante enviará um bot seu para competir contra os de outros participantes em um sistema de eliminatórias.
+
+Os participantes serão divididos em grupos de até 8 competidores, com os quais serão realizadas pelo menos 3 rodadas para decidir quais bots avançam de fase.
+
+A cada fase os vencedores da fase anterior competirão entre si, seguindo um sistema de eliminatórias, até que se encontre o vencedor.
+
 
 **Regras Técnicas**
 
@@ -76,21 +77,21 @@ Meteor Radius | 4 m, 2 m, 1 m |
 
 ## Manual Técnico
 
-Dentro do pacote estamos disponibilizando a interface para implementação dos bots em 3 linguagens diferentes (Python, Java e C++). O participante poderá escolher a linguagem que preferir. Todo esse material estará localizado na pasta Bots.
+Dentro do pacote estamos disponibilizando a interface para implementação dos bots em 3 linguagens diferentes (Python, Java e C++). O participante poderá escolher a linguagem que preferir.
 
 As entidades listadas a seguir possuem representações similares nas 3 linguagens:
 
-
-
+**GameState**
+Contem toda a representação do estado atual da partida.
 
 Atributos | Tipo | Descrição
 ----------|------|----------
 GameState.timestep | float | Intervalo fixo entre ciclos / ticks do jogo (em segundos)
 GameState.tick | int | Ciclo atual do jogo. Pode pular mais de um valor se bot demorar muito para responder.
 GameState.arenaRadius | float | Raio da arena
-GameState.ships | mapa / dict <uid: Ship> | Dicionário contendo todas naves ativas e presentes no jogo
-GameState.rocks | mapa / dict <uid: Rock> | Dicionário contendo todas pedras ativas e presentes no jogo
-GameState.lasers | mapa / dict <uid: Laser> |Dicionário contendo todos lasers ativos e presentes no jogo
+GameState.ships | mapa/dict uid:Ship | Dicionário contendo todas naves ativas e presentes no jogo
+GameState.rocks | mapa/dict uid:Rock | Dicionário contendo todas pedras ativas e presentes no jogo
+GameState.lasers | mapa/dict uid:Laser |Dicionário contendo todos lasers ativos e presentes no jogo
 [Método] GameState.log(String msg) | | Envia uma mensagem de debug / log para ser mostrada dentro do jogo. 
 
 
@@ -151,6 +152,7 @@ Para instalar o bot, execute o jogo e através do menu "Install New Bot" configu
 
 **ATENÇÃO:**
 _A interface utiliza os pipes std:in, std:out e std:err para realizar a comunicação. Portanto, qualquer  chamada que os utilize pode ocasionar causar erros (puts, System.out, cout, etc...)._
+
 Utilize GameState.log(mensagem) para mostrar mensagens de log dentro da partida.
 
 ## Instruções Java
@@ -167,6 +169,7 @@ Para instalar o bot, execute o jogo e através do menu "Install New Bot" configu
 
 **ATENÇÃO:**
 _A interface utiliza os pipes std:in, std:out e std:err para realizar a comunicação. Portanto, qualquer  chamada que os utilize pode ocasionar causar erros (puts, System.out, cout, etc...)._
+
 Utilize GameState.log(mensagem) para mostrar mensagens de log dentro da partida.
 
 ## Instruções C++
@@ -183,6 +186,7 @@ Para instalar o bot, execute o jogo e através do menu "Install New Bot" configu
 
 **ATENÇÃO:**
 _A interface utiliza os pipes std:in, std:out e std:err para realizar a comunicação. Portanto, qualquer  chamada que os utilize pode ocasionar causar erros (puts, System.out, cout, etc...)._
+
 Utilize GameState.log(mensagem) para mostrar mensagens de log dentro da partida.
 
 
