@@ -117,7 +117,7 @@ Ship.velang | float | Velocidade angular da nave (por segundo)
 Ship.charge | float | Força carregada da arma laser
 Ship.score | int | Número de abates
 
-Rock : GameObject
+**Rock : GameObject**
 somente atributos herdados de GameObject
 
 **Laser : GameObject**
