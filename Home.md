@@ -49,7 +49,7 @@ O participante será desqualificado se o bot:
 * Montar time com outro bot
 * Utilizar má fé para adquirir vantagem
 
-Manual Gameplay
+## Manual Gameplay
 
 O controle da nave é feito por meio dos thrusters. O Main Thruster é mais potente que faz o movemento pra frente e para traz. Os Side Thrusters servem para rotação quando em sentidos alternados e para movimento lateral quando no mesmo sentido. 
 
