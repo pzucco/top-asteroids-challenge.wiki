@@ -37,6 +37,9 @@ Os participantes serão divididos em grupos de até 8 competidores, com os quais
 
 A cada fase os vencedores da fase anterior competirão entre si, seguindo um sistema de eliminatórias, até que se encontre o vencedor.
 
+## Como Participar
+
+Dê "watch" no repositório (para receber feed de notícias ou enviar perguntas), baixe o repositório, programe seu bot utilizando o jogo para testa-lo, e finalmente envie os fontes até a data limite de submissão, seguindo todas as regras.
 
 ## Regras Técnicas
 
