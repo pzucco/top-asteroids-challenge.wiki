@@ -4,15 +4,16 @@
 # Table of Contents
 1. [Sobre Top Asteroids](## Sobre Top Asteroids)
 2. [Regras Gameplay](## Regras Gameplay)
-2. [Regras Campeonato](## Regras Campeonato)
-2. [Regras Técnicas](## Regras Técnicas)
-3. [Manual Gameplay](## Manual Gameplay)
-4. [Manual Técnico](## Manual Técnico)
-5. [Instruções Python](## Instruções Python)
-6. [Instruções Java](## Instruções Java)
-7. [Instruções C++](## Instruções C++)
-8. [Submissão](## Submissão)
-9. [Premiação](## Premiação)
+3. [Regras Campeonato](## Regras Campeonato)
+4. [Regras Técnicas](## Regras Técnicas)
+5. [Manual Gameplay](## Manual Gameplay)
+6. [Como Participar](## Como Participar)
+7. [Manual Técnico](## Manual Técnico)
+8. [Instruções Python](## Instruções Python)
+9. [Instruções Java](## Instruções Java)
+10. [Instruções C++](## Instruções C++)
+11. [Submissão](## Submissão)
+12. [Premiação](## Premiação)
 
 
 ## Sobre Top Asteroids
