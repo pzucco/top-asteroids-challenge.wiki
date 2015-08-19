@@ -15,6 +15,7 @@
 10. [Instruções C++](## Instruções C++)
 11. [Submissão](## Submissão)
 12. [Premiação](## Premiação)
+13. [Contato](## Contato)
 
 
 ## Sobre Top Asteroids
@@ -41,7 +42,7 @@ A cada fase os vencedores da fase anterior competirão entre si, seguindo um sis
 
 ## Como Participar
 
-Dê "watch" no repositório (para receber feed de notícias ou enviar perguntas), baixe o repositório, programe seu bot utilizando o jogo para testa-lo, e finalmente envie os fontes até a data limite de submissão, seguindo todas as regras.
+Dê "watch" neste repositório (para receber feed de notícias ou enviar perguntas), baixe o repositório, programe seu bot utilizando o jogo para testa-lo, e finalmente envie os fontes até a data limite de submissão, seguindo todas as regras.
 
 ## Regras
 
@@ -210,3 +211,9 @@ Envie um email com arquivo contendo o código-fonte do seu bot, junto com instru
 ## Premiação
 
 O vencedor da final da competição vai ganhar 1 iPad!
+
+## Contato
+
+Se encontrar problema, tiver dúvidas ou sugestões, entre em contato através do grupo: desafio@tfgco.com
+
+Além disso, fique atento a possíveis threads iniciadas aqui: https://github.com/pzucco/top-asteroids-challenge/issues 
